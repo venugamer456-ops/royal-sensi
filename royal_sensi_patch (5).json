@@ -1,0 +1,82 @@
+{
+  "app": "Royal Sensi",
+  "version": "v2.5",
+  "obPatch": "OB52",
+  "scale": "0-200",
+  "notes": "Updated Free Fire India & MAX OB52 sensitivity pack with iQOO Z10 Lite, Infinix Note 40, Redmi 12, and popular Indian gaming phones.",
+  "modes": {
+    "cs": {
+      "name": "CS (Clash Squad)",
+      "fireButtonSize": 50,
+      "aimPrecision": "Default",
+      "quickWeaponSwitch": true,
+      "sensitivity": {
+        "general": 192,
+        "redDot": 184,
+        "scope2x": 166,
+        "scope4x": 152,
+        "sniper": 95,
+        "freeLook": 145
+      }
+    },
+    "br": {
+      "name": "BR (Battle Royale)",
+      "fireButtonSize": 52,
+      "aimPrecision": "Default",
+      "quickWeaponSwitch": true,
+      "sensitivity": {
+        "general": 180,
+        "redDot": 170,
+        "scope2x": 155,
+        "scope4x": 145,
+        "sniper": 95,
+        "freeLook": 130
+      }
+    },
+    "room1v1": {
+      "name": "1v1 Room Matches",
+      "fireButtonSize": 47,
+      "aimPrecision": "Default",
+      "quickWeaponSwitch": true,
+      "sensitivity": {
+        "general": 195,
+        "redDot": 188,
+        "scope2x": 170,
+        "scope4x": 158,
+        "sniper": 92,
+        "freeLook": 138
+      }
+    }
+  },
+  "phones": {
+    "iQOO Z10 Lite": { "ram": "6", "device": "mid" },
+    "Infinix Note 40": { "ram": "8", "device": "mid" },
+    "Infinix Note 40 5G": { "ram": "8", "device": "mid" },
+    "Redmi 12": { "ram": "6", "device": "mid" },
+    "Redmi 12 5G": { "ram": "6", "device": "mid" },
+    "Poco X6 Pro": { "ram": "12", "device": "high" },
+    "Poco F6": { "ram": "12", "device": "high" },
+    "Poco M6 Pro": { "ram": "6", "device": "mid" },
+    "Redmi Note 13 Pro": { "ram": "8", "device": "mid" },
+    "Redmi Note 13": { "ram": "6", "device": "mid" },
+    "Redmi 13C": { "ram": "4", "device": "low" },
+    "iQOO Neo 9 Pro": { "ram": "12", "device": "high" },
+    "iQOO Z9": { "ram": "8", "device": "mid" },
+    "Realme GT 6T": { "ram": "12", "device": "high" },
+    "Realme Narzo 70": { "ram": "6", "device": "mid" },
+    "Realme C55": { "ram": "4", "device": "low" },
+    "OnePlus 12R": { "ram": "16", "device": "high" },
+    "OnePlus Nord CE 4": { "ram": "8", "device": "mid" },
+    "Samsung Galaxy A55": { "ram": "8", "device": "mid" },
+    "Samsung Galaxy M35": { "ram": "6", "device": "mid" },
+    "Samsung Galaxy A15": { "ram": "4", "device": "low" },
+    "Vivo T3 5G": { "ram": "8", "device": "mid" },
+    "Vivo V30": { "ram": "8", "device": "mid" },
+    "Infinix GT 20 Pro": { "ram": "12", "device": "high" },
+    "Tecno Pova 6 Pro": { "ram": "8", "device": "mid" },
+    "Nothing Phone 2a": { "ram": "8", "device": "mid" },
+    "iPhone 15": { "ram": "6", "device": "high" },
+    "iPhone 13": { "ram": "4", "device": "high" },
+    "ASUS ROG Phone 8": { "ram": "16", "device": "high" }
+  }
+}

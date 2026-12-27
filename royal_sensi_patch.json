@@ -1,9 +1,9 @@
 {
   "app": "Royal Sensi",
-  "version": "v2.5",
+  "version": "v2.6",
   "obPatch": "OB52",
   "scale": "0-200",
-  "notes": "Updated Free Fire India & MAX OB52 sensitivity pack with iQOO Z10 Lite, Infinix Note 40, Redmi 12, and popular Indian gaming phones.",
+  "notes": "Expanded database with 377 mobile models across Redmi, Xiaomi, POCO, iQOO, Vivo, Realme, Samsung, OnePlus, Infinix, Tecno, OPPO, Motorola, Nothing, Pixel, iPhone, Lava, Itel, and ROG gaming phones.",
   "modes": {
     "cs": {
       "name": "CS (Clash Squad)",
@@ -49,34 +49,1513 @@
     }
   },
   "phones": {
-    "iQOO Z10 Lite": { "ram": "6", "device": "mid" },
-    "Infinix Note 40": { "ram": "8", "device": "mid" },
-    "Infinix Note 40 5G": { "ram": "8", "device": "mid" },
-    "Redmi 12": { "ram": "6", "device": "mid" },
-    "Redmi 12 5G": { "ram": "6", "device": "mid" },
-    "Poco X6 Pro": { "ram": "12", "device": "high" },
-    "Poco F6": { "ram": "12", "device": "high" },
-    "Poco M6 Pro": { "ram": "6", "device": "mid" },
-    "Redmi Note 13 Pro": { "ram": "8", "device": "mid" },
-    "Redmi Note 13": { "ram": "6", "device": "mid" },
-    "Redmi 13C": { "ram": "4", "device": "low" },
-    "iQOO Neo 9 Pro": { "ram": "12", "device": "high" },
-    "iQOO Z9": { "ram": "8", "device": "mid" },
-    "Realme GT 6T": { "ram": "12", "device": "high" },
-    "Realme Narzo 70": { "ram": "6", "device": "mid" },
-    "Realme C55": { "ram": "4", "device": "low" },
-    "OnePlus 12R": { "ram": "16", "device": "high" },
-    "OnePlus Nord CE 4": { "ram": "8", "device": "mid" },
-    "Samsung Galaxy A55": { "ram": "8", "device": "mid" },
-    "Samsung Galaxy M35": { "ram": "6", "device": "mid" },
-    "Samsung Galaxy A15": { "ram": "4", "device": "low" },
-    "Vivo T3 5G": { "ram": "8", "device": "mid" },
-    "Vivo V30": { "ram": "8", "device": "mid" },
-    "Infinix GT 20 Pro": { "ram": "12", "device": "high" },
-    "Tecno Pova 6 Pro": { "ram": "8", "device": "mid" },
-    "Nothing Phone 2a": { "ram": "8", "device": "mid" },
-    "iPhone 15": { "ram": "6", "device": "high" },
-    "iPhone 13": { "ram": "4", "device": "high" },
-    "ASUS ROG Phone 8": { "ram": "16", "device": "high" }
+    "iQOO Z10 Lite": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Infinix Note 40": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Infinix Note 40 5G": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Redmi 12": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Redmi 12 5G": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Redmi 9": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Redmi 9A": {
+      "ram": "2",
+      "device": "low"
+    },
+    "Redmi 9C": {
+      "ram": "3",
+      "device": "low"
+    },
+    "Redmi 9 Power": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Redmi 10": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Redmi 10A": {
+      "ram": "3",
+      "device": "low"
+    },
+    "Redmi 10C": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Redmi 10 Prime": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Redmi 11 Prime": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Redmi 11 Prime 5G": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Redmi 12C": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Redmi 13": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Redmi 13 5G": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Redmi 13C": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Redmi 13C 5G": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Redmi 14C": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Redmi A2": {
+      "ram": "2",
+      "device": "low"
+    },
+    "Redmi A3": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Redmi Note 8": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Redmi Note 8 Pro": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Redmi Note 9": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Redmi Note 9 Pro": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Redmi Note 9 Pro Max": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Redmi Note 10": {
+      "ram": "4",
+      "device": "mid"
+    },
+    "Redmi Note 10S": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Redmi Note 10 Pro": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Redmi Note 10 Pro Max": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Redmi Note 11": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Redmi Note 11S": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Redmi Note 11 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Redmi Note 12": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Redmi Note 12 5G": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Redmi Note 12 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Redmi Note 12 Pro+": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Redmi Note 13": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Redmi Note 13 5G": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Redmi Note 13 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Redmi Note 13 Pro+": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Redmi Note 14": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Redmi Note 14 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Redmi Note 14 Pro+": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Xiaomi 11i": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Xiaomi 12 Pro": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Xiaomi 13 Pro": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Xiaomi 14": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Xiaomi 14 Civi": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Xiaomi 15": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Poco C51": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Poco C55": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Poco C61": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Poco C65": {
+      "ram": "6",
+      "device": "low"
+    },
+    "Poco C75": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Poco M3": {
+      "ram": "6",
+      "device": "low"
+    },
+    "Poco M4 Pro": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Poco M5": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Poco M6": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Poco M6 Pro": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Poco M6 Pro 5G": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Poco M7 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Poco X3": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Poco X3 Pro": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Poco X4 Pro": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Poco X5": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Poco X5 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Poco X6": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Poco X6 Neo": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Poco X6 Pro": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Poco X7": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Poco X7 Pro": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Poco F4": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Poco F5": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Poco F6": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Poco F7": {
+      "ram": "12",
+      "device": "high"
+    },
+    "iQOO Z6": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "iQOO Z6 Lite": {
+      "ram": "4",
+      "device": "low"
+    },
+    "iQOO Z6 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "iQOO Z7": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "iQOO Z7s": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "iQOO Z7 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "iQOO Z9": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "iQOO Z9 Lite": {
+      "ram": "6",
+      "device": "low"
+    },
+    "iQOO Z9s": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "iQOO Z9s Pro": {
+      "ram": "8",
+      "device": "high"
+    },
+    "iQOO Z9x": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "iQOO Z10": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "iQOO Z10x": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "iQOO Neo 6": {
+      "ram": "8",
+      "device": "high"
+    },
+    "iQOO Neo 7": {
+      "ram": "8",
+      "device": "high"
+    },
+    "iQOO Neo 7 Pro": {
+      "ram": "12",
+      "device": "high"
+    },
+    "iQOO Neo 9 Pro": {
+      "ram": "12",
+      "device": "high"
+    },
+    "iQOO Neo 10R": {
+      "ram": "12",
+      "device": "high"
+    },
+    "iQOO 11": {
+      "ram": "16",
+      "device": "high"
+    },
+    "iQOO 12": {
+      "ram": "12",
+      "device": "high"
+    },
+    "iQOO 13": {
+      "ram": "16",
+      "device": "high"
+    },
+    "Vivo Y16": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Vivo Y17s": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Vivo Y18": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Vivo Y20": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Vivo Y21": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Vivo Y22": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Vivo Y27": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Vivo Y28": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Vivo Y28s": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Vivo Y36": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Vivo Y56": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Vivo Y58": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Vivo Y200": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Vivo Y200e": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Vivo Y300": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Vivo T1": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Vivo T1 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Vivo T2": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Vivo T2x": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Vivo T2 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Vivo T3 5G": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Vivo T3 Lite": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Vivo T3x": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Vivo T3 Pro": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Vivo T3 Ultra": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Vivo T4x": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Vivo V25": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Vivo V27": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Vivo V29": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Vivo V29e": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Vivo V30": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Vivo V30e": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Vivo V30 Pro": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Vivo V40": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Vivo V40e": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Vivo V40 Pro": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Vivo X90": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Vivo X100": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Vivo X100 Pro": {
+      "ram": "16",
+      "device": "high"
+    },
+    "Vivo X200": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Realme C30": {
+      "ram": "3",
+      "device": "low"
+    },
+    "Realme C33": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Realme C35": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Realme C51": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Realme C53": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Realme C55": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Realme C61": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Realme C63": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Realme C65": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Realme C67": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Realme Narzo 50": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Realme Narzo 50A": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Realme Narzo 50i": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Realme Narzo 60": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Realme Narzo 60x": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Realme Narzo 60 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Realme Narzo 70": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Realme Narzo 70x": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Realme Narzo 70 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Realme Narzo 70 Turbo": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Realme Narzo N53": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Realme Narzo N55": {
+      "ram": "6",
+      "device": "low"
+    },
+    "Realme Narzo N61": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Realme Narzo N65": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Realme 9": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Realme 9i": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Realme 9 Pro": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Realme 9 Pro+": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Realme 10": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Realme 10 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Realme 10 Pro+": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Realme 11": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Realme 11x": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Realme 11 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Realme 11 Pro+": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Realme 12": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Realme 12x": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Realme 12+": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Realme 12 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Realme 12 Pro+": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Realme 13": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Realme 13+": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Realme 13 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Realme 13 Pro+": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Realme 14x": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Realme P1": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Realme P1 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Realme P2 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Realme GT Neo 3": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Realme GT 2": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Realme GT 6": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Realme GT 6T": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Realme GT 7 Pro": {
+      "ram": "16",
+      "device": "high"
+    },
+    "Samsung Galaxy A04": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Samsung Galaxy A05": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Samsung Galaxy A05s": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Samsung Galaxy A06": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Samsung Galaxy A13": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Samsung Galaxy A14": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Samsung Galaxy A14 5G": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Samsung Galaxy A15": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Samsung Galaxy A15 5G": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Samsung Galaxy A16": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Samsung Galaxy A23": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Samsung Galaxy A24": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Samsung Galaxy A25": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Samsung Galaxy A34": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Samsung Galaxy A35": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Samsung Galaxy A54": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Samsung Galaxy A55": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Samsung Galaxy M04": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Samsung Galaxy M05": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Samsung Galaxy M13": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Samsung Galaxy M14": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Samsung Galaxy M15": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Samsung Galaxy M33": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Samsung Galaxy M34": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Samsung Galaxy M35": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Samsung Galaxy M53": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Samsung Galaxy M55": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Samsung Galaxy F13": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Samsung Galaxy F14": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Samsung Galaxy F15": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Samsung Galaxy F23": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Samsung Galaxy F34": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Samsung Galaxy F54": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Samsung Galaxy F55": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Samsung Galaxy S21 FE": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Samsung Galaxy S22": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Samsung Galaxy S23": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Samsung Galaxy S23 FE": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Samsung Galaxy S23 Ultra": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Samsung Galaxy S24": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Samsung Galaxy S24 FE": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Samsung Galaxy S24+": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Samsung Galaxy S24 Ultra": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Samsung Galaxy S25": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Samsung Galaxy S25 Ultra": {
+      "ram": "12",
+      "device": "high"
+    },
+    "OnePlus Nord CE 2 Lite": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "OnePlus Nord CE 3": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "OnePlus Nord CE 3 Lite": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "OnePlus Nord CE 4": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "OnePlus Nord CE 4 Lite": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "OnePlus Nord 2T": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "OnePlus Nord 3": {
+      "ram": "8",
+      "device": "high"
+    },
+    "OnePlus Nord 4": {
+      "ram": "8",
+      "device": "high"
+    },
+    "OnePlus 10R": {
+      "ram": "8",
+      "device": "high"
+    },
+    "OnePlus 11": {
+      "ram": "12",
+      "device": "high"
+    },
+    "OnePlus 11R": {
+      "ram": "16",
+      "device": "high"
+    },
+    "OnePlus 12": {
+      "ram": "16",
+      "device": "high"
+    },
+    "OnePlus 12R": {
+      "ram": "16",
+      "device": "high"
+    },
+    "OnePlus 13": {
+      "ram": "16",
+      "device": "high"
+    },
+    "OnePlus 13R": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Infinix Smart 7": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Infinix Smart 8": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Infinix Smart 8 HD": {
+      "ram": "3",
+      "device": "low"
+    },
+    "Infinix Hot 20": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Infinix Hot 30": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Infinix Hot 30i": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Infinix Hot 40i": {
+      "ram": "8",
+      "device": "low"
+    },
+    "Infinix Hot 50 5G": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Infinix Note 12": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Infinix Note 30": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Infinix Note 30 5G": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Infinix Note 40 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Infinix Note 40X": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Infinix Zero 30": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Infinix Zero 40": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Infinix GT 10 Pro": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Infinix GT 20 Pro": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Tecno Spark 10": {
+      "ram": "8",
+      "device": "low"
+    },
+    "Tecno Spark 10C": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Tecno Spark 20": {
+      "ram": "8",
+      "device": "low"
+    },
+    "Tecno Spark 20C": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Tecno Spark 20 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Tecno Spark 30C": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Tecno Spark Go 2024": {
+      "ram": "3",
+      "device": "low"
+    },
+    "Tecno Pova 4": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Tecno Pova 5": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Tecno Pova 5 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Tecno Pova 6": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Tecno Pova 6 Neo": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Tecno Pova 6 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Tecno Camon 20": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Tecno Camon 20 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Tecno Camon 30": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "OPPO A17": {
+      "ram": "4",
+      "device": "low"
+    },
+    "OPPO A18": {
+      "ram": "4",
+      "device": "low"
+    },
+    "OPPO A38": {
+      "ram": "4",
+      "device": "low"
+    },
+    "OPPO A58": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "OPPO A59": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "OPPO A78": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "OPPO A79": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "OPPO A3": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "OPPO A3x": {
+      "ram": "4",
+      "device": "low"
+    },
+    "OPPO A3 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "OPPO F21 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "OPPO F23": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "OPPO F25 Pro": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "OPPO F27": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "OPPO F27 Pro+": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "OPPO K10": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "OPPO K12x": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "OPPO Reno 8": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "OPPO Reno 10": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "OPPO Reno 10 Pro": {
+      "ram": "12",
+      "device": "high"
+    },
+    "OPPO Reno 11": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "OPPO Reno 11 Pro": {
+      "ram": "12",
+      "device": "high"
+    },
+    "OPPO Reno 12": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "OPPO Reno 12 Pro": {
+      "ram": "12",
+      "device": "high"
+    },
+    "OPPO Find X8": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Moto G04": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Moto G14": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Moto G24": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Moto G32": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Moto G34": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Moto G35": {
+      "ram": "4",
+      "device": "low"
+    },
+    "Moto G45": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Moto G54": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Moto G64": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Moto G73": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Moto G84": {
+      "ram": "12",
+      "device": "mid"
+    },
+    "Moto G85": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Motorola Edge 40": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Motorola Edge 40 Neo": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Motorola Edge 50": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Motorola Edge 50 Fusion": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Motorola Edge 50 Neo": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Motorola Edge 50 Pro": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Motorola Edge 50 Ultra": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Nothing Phone 1": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Nothing Phone 2": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Nothing Phone 2a": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Nothing Phone 2a Plus": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "CMF Phone 1": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Google Pixel 6a": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Google Pixel 7": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Google Pixel 7a": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Google Pixel 7 Pro": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Google Pixel 8": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Google Pixel 8a": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Google Pixel 8 Pro": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Google Pixel 9": {
+      "ram": "12",
+      "device": "high"
+    },
+    "Google Pixel 9 Pro": {
+      "ram": "16",
+      "device": "high"
+    },
+    "iPhone XR": {
+      "ram": "3",
+      "device": "mid"
+    },
+    "iPhone 11": {
+      "ram": "4",
+      "device": "high"
+    },
+    "iPhone 12": {
+      "ram": "4",
+      "device": "high"
+    },
+    "iPhone 12 Pro": {
+      "ram": "6",
+      "device": "high"
+    },
+    "iPhone 13": {
+      "ram": "4",
+      "device": "high"
+    },
+    "iPhone 13 Pro": {
+      "ram": "6",
+      "device": "high"
+    },
+    "iPhone 14": {
+      "ram": "6",
+      "device": "high"
+    },
+    "iPhone 14 Plus": {
+      "ram": "6",
+      "device": "high"
+    },
+    "iPhone 14 Pro": {
+      "ram": "6",
+      "device": "high"
+    },
+    "iPhone 14 Pro Max": {
+      "ram": "6",
+      "device": "high"
+    },
+    "iPhone 15": {
+      "ram": "6",
+      "device": "high"
+    },
+    "iPhone 15 Plus": {
+      "ram": "6",
+      "device": "high"
+    },
+    "iPhone 15 Pro": {
+      "ram": "8",
+      "device": "high"
+    },
+    "iPhone 15 Pro Max": {
+      "ram": "8",
+      "device": "high"
+    },
+    "iPhone 16": {
+      "ram": "8",
+      "device": "high"
+    },
+    "iPhone 16 Plus": {
+      "ram": "8",
+      "device": "high"
+    },
+    "iPhone 16 Pro": {
+      "ram": "8",
+      "device": "high"
+    },
+    "iPhone 16 Pro Max": {
+      "ram": "8",
+      "device": "high"
+    },
+    "Lava Blaze 2": {
+      "ram": "6",
+      "device": "low"
+    },
+    "Lava Blaze 5G": {
+      "ram": "6",
+      "device": "mid"
+    },
+    "Lava Storm 5G": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Lava Agni 2": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Lava Agni 3": {
+      "ram": "8",
+      "device": "mid"
+    },
+    "Itel P55": {
+      "ram": "6",
+      "device": "low"
+    },
+    "Itel S23": {
+      "ram": "8",
+      "device": "low"
+    },
+    "Itel S24": {
+      "ram": "8",
+      "device": "low"
+    },
+    "ASUS ROG Phone 6": {
+      "ram": "12",
+      "device": "high"
+    },
+    "ASUS ROG Phone 7": {
+      "ram": "16",
+      "device": "high"
+    },
+    "ASUS ROG Phone 8": {
+      "ram": "16",
+      "device": "high"
+    },
+    "ASUS ROG Phone 8 Pro": {
+      "ram": "16",
+      "device": "high"
+    },
+    "RedMagic 8 Pro": {
+      "ram": "12",
+      "device": "high"
+    },
+    "RedMagic 9 Pro": {
+      "ram": "16",
+      "device": "high"
+    },
+    "RedMagic 9S Pro": {
+      "ram": "16",
+      "device": "high"
+    },
+    "Black Shark 5 Pro": {
+      "ram": "12",
+      "device": "high"
+    }
   }
 }

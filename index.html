@@ -84,59 +84,6 @@
   </style>
 </head>
 <body class="min-h-screen antialiased selection:bg-orange-500/30 selection:text-orange-200">
-  <!-- Royal Sensi Intro Video Splash Screen (WebView-safe) -->
-  <div id="royal-intro-splash" style="position:fixed;inset:0;z-index:9999;background:#020617;display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity 0.45s ease;">
-    <div id="royal-intro-loader" style="text-align:center;color:#fb923c;font-family:sans-serif;">
-      <div style="font-size:24px;font-weight:900;letter-spacing:0.14em;color:#fff;">ROYAL <span style="color:#fb923c;">SENSI</span></div>
-      <div style="margin-top:10px;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#94a3b8;">Loading...</div>
-    </div>
-    <video id="royal-intro-video" muted playsinline style="display:none;width:100%;height:100%;object-fit:contain;max-width:100vw;max-height:100vh;background:#020617;"></video>
-    <button id="royal-intro-skip" type="button" style="position:absolute;top:16px;right:16px;padding:7px 14px;border-radius:9999px;background:rgba(15,23,42,0.85);color:#fb923c;border:1px solid rgba(251,146,60,0.45);font-size:12px;font-weight:700;cursor:pointer;">Skip &rarr;</button>
-  </div>
-  <script>
-    (function () {
-      var splash = document.getElementById('royal-intro-splash');
-      var vid = document.getElementById('royal-intro-video');
-      var loader = document.getElementById('royal-intro-loader');
-      var skipBtn = document.getElementById('royal-intro-skip');
-      if (!splash || !vid) return;
-      var closed = false;
-      var blobUrl = null;
-      function closeSplash() {
-        if (closed) return;
-        closed = true;
-        try { vid.pause(); } catch (e) {}
-        if (blobUrl) { try { URL.revokeObjectURL(blobUrl); } catch (e) {} }
-        splash.style.opacity = '0';
-        splash.style.pointerEvents = 'none';
-        setTimeout(function () {
-          if (splash && splash.parentNode) splash.parentNode.removeChild(splash);
-        }, 480);
-      }
-      if (skipBtn) skipBtn.addEventListener('click', closeSplash);
-      vid.addEventListener('ended', closeSplash);
-      vid.addEventListener('error', closeSplash);
-
-      // Load intro.mp4 safely via fetch+Blob after page finishes loading (avoids Android WebView media errors)
-      window.addEventListener('load', function () {
-        var safetyTimer = setTimeout(closeSplash, 12000);
-        fetch('./intro.mp4')
-          .then(function (res) { return res.ok ? res.blob() : null; })
-          .then(function (blob) {
-            if (!blob || closed) { closeSplash(); return; }
-            blobUrl = URL.createObjectURL(blob);
-            vid.src = blobUrl;
-            vid.style.display = 'block';
-            if (loader) loader.style.display = 'none';
-            var p = vid.play();
-            if (p && typeof p.catch === 'function') {
-              p.catch(function () { clearTimeout(safetyTimer); closeSplash(); });
-            }
-          })
-          .catch(function () { clearTimeout(safetyTimer); closeSplash(); });
-      });
-    })();
-  </script>
 
 
   <!-- Toast Container -->

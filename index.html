@@ -393,10 +393,6 @@
                 <button type="button" data-theme-btn="glass" class="theme-pill px-2.5 py-1 rounded-md text-[11px] font-bold transition cursor-pointer">Glass</button>
                 <button type="button" data-theme-btn="light" class="theme-pill px-2.5 py-1 rounded-md text-[11px] font-bold transition cursor-pointer">Light</button>
               </div>
-              <a id="btn-download-apk" href="./Royal-Sensi.apk" download="Royal-Sensi.apk" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-xs sm:text-sm transition cursor-pointer shadow-lg shadow-emerald-500/25">
-                <i data-lucide="download" class="w-4 h-4"></i>
-                Download APK
-              </a>
               <button id="btn-copy-top" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-orange-500 hover:bg-orange-400 text-slate-950 font-bold text-xs sm:text-sm transition cursor-pointer shadow-lg shadow-orange-500/25">
                 <i data-lucide="copy" class="w-4 h-4"></i>
                 Copy Sensi
@@ -2460,11 +2456,6 @@
         try { savedTheme = localStorage.getItem(THEME_KEY) || 'dark'; } catch (e) {}
         applyTheme(savedTheme, false);
 
-        // Hide Download APK button when opened inside the Android WebView APK itself
-        const dlApkBtn = document.getElementById('btn-download-apk');
-        if (dlApkBtn && /;\s*wv\)/i.test(navigator.userAgent)) {
-          dlApkBtn.classList.add('hidden');
-        }
 
         // Silently sync live JSON patch from GitHub Pages for all users
         const REMOTE_PATCH_URL = 'https://venugamer456-ops.github.io/royal-sensi/royal_sensi_patch.json';

@@ -81,6 +81,192 @@
       user-select: none;
       -webkit-user-select: none;
     }
+
+    /* === Theme Switcher Pills === */
+    .theme-pill {
+      color: #cbd5e1;
+      background: transparent;
+    }
+    .theme-pill:hover {
+      color: #ffffff;
+    }
+    .theme-pill-active {
+      background: linear-gradient(135deg, #f97316, #ea580c);
+      color: #ffffff !important;
+      box-shadow: 0 2px 10px rgba(249, 115, 22, 0.4);
+    }
+
+    /* === GLASS THEME (Liquid Frosted Glassmorphism) === */
+    html[data-theme="glass"] body {
+      background-color: #070b1a;
+      background-image:
+        radial-gradient(circle at 12% 14%, rgba(249, 115, 22, 0.32) 0%, transparent 42%),
+        radial-gradient(circle at 86% 18%, rgba(56, 189, 248, 0.28) 0%, transparent 44%),
+        radial-gradient(circle at 52% 62%, rgba(139, 92, 246, 0.26) 0%, transparent 50%),
+        radial-gradient(circle at 82% 88%, rgba(234, 88, 12, 0.24) 0%, transparent 45%),
+        linear-gradient(145deg, #070b1a 0%, #0f172a 50%, #141029 100%);
+      background-attachment: fixed;
+      color: #f8fafc;
+    }
+    html[data-theme="glass"] .glass-card,
+    html[data-theme="glass"] .mode-tab {
+      background: rgba(15, 23, 42, 0.38) !important;
+      backdrop-filter: blur(22px) saturate(175%) !important;
+      -webkit-backdrop-filter: blur(22px) saturate(175%) !important;
+      border-color: rgba(255, 255, 255, 0.2) !important;
+      box-shadow: 0 10px 32px rgba(2, 6, 23, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
+    }
+    html[data-theme="glass"] .mode-tab-active {
+      background: linear-gradient(135deg, rgba(249, 115, 22, 0.34), rgba(139, 92, 246, 0.22)) !important;
+      border-color: rgba(251, 146, 60, 0.85) !important;
+      box-shadow: 0 8px 28px rgba(249, 115, 22, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.28) !important;
+    }
+    html[data-theme="glass"] .glass-card .bg-slate-900\/80,
+    html[data-theme="glass"] .glass-card .bg-slate-900\/70,
+    html[data-theme="glass"] .glass-card .bg-slate-900\/60,
+    html[data-theme="glass"] .glass-card .bg-slate-950\/60,
+    html[data-theme="glass"] .glass-card .bg-slate-950\/70,
+    html[data-theme="glass"] .glass-card .bg-slate-950 {
+      background-color: rgba(15, 23, 42, 0.35) !important;
+      border-color: rgba(255, 255, 255, 0.16) !important;
+    }
+    html[data-theme="glass"] #phone-search-results {
+      background: rgba(15, 23, 42, 0.82) !important;
+      backdrop-filter: blur(22px) saturate(180%) !important;
+      -webkit-backdrop-filter: blur(22px) saturate(180%) !important;
+      border-color: rgba(251, 146, 60, 0.55) !important;
+    }
+    html[data-theme="glass"] input[type="range"].ff-slider {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    /* === LIGHT MODE (Crisp Daylight High-Contrast) === */
+    html[data-theme="light"] body {
+      background: linear-gradient(180deg, #f8fafc 0%, #eef2f7 100%);
+      color: #0f172a;
+    }
+    html[data-theme="light"] .glass-card,
+    html[data-theme="light"] .mode-tab {
+      background: rgba(255, 255, 255, 0.96) !important;
+      border-color: #cbd5e1 !important;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.06) !important;
+      color: #0f172a;
+    }
+    html[data-theme="light"] .mode-tab-active {
+      background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%) !important;
+      border-color: #f97316 !important;
+      box-shadow: 0 6px 20px rgba(249, 115, 22, 0.18) !important;
+    }
+    html[data-theme="light"] .glass-card .bg-slate-900,
+    html[data-theme="light"] .glass-card .bg-slate-900\/80,
+    html[data-theme="light"] .glass-card .bg-slate-900\/70,
+    html[data-theme="light"] .glass-card .bg-slate-900\/60,
+    html[data-theme="light"] .glass-card .bg-slate-950,
+    html[data-theme="light"] .glass-card .bg-slate-950\/60,
+    html[data-theme="light"] .glass-card .bg-slate-950\/70,
+    html[data-theme="light"] .glass-card .bg-slate-950\/80,
+    html[data-theme="light"] .glass-card .bg-slate-800,
+    html[data-theme="light"] .glass-card .bg-slate-800\/80,
+    html[data-theme="light"] .glass-card .bg-slate-800\/90 {
+      background-color: #f1f5f9 !important;
+      border-color: #cbd5e1 !important;
+    }
+    html[data-theme="light"] .glass-card input[type="text"],
+    html[data-theme="light"] .glass-card input[type="password"],
+    html[data-theme="light"] .glass-card select {
+      background-color: #ffffff !important;
+      color: #0f172a !important;
+      border-color: #cbd5e1 !important;
+    }
+    html[data-theme="light"] .glass-card input::placeholder {
+      color: #64748b !important;
+    }
+    html[data-theme="light"] .glass-card .text-white,
+    html[data-theme="light"] .mode-tab .text-white,
+    html[data-theme="light"] #phone-search-results .text-white {
+      color: #0f172a !important;
+    }
+    html[data-theme="light"] .glass-card .text-slate-100,
+    html[data-theme="light"] .glass-card .text-slate-200,
+    html[data-theme="light"] .glass-card .text-slate-300,
+    html[data-theme="light"] .mode-tab .text-slate-300 {
+      color: #334155 !important;
+    }
+    html[data-theme="light"] .glass-card .text-slate-400,
+    html[data-theme="light"] .mode-tab .text-slate-400 {
+      color: #475569 !important;
+    }
+    html[data-theme="light"] .glass-card .text-sky-300,
+    html[data-theme="light"] #phone-search-results .text-sky-300 {
+      color: #0369a1 !important;
+    }
+    html[data-theme="light"] .glass-card .text-amber-300 {
+      color: #b45309 !important;
+    }
+    html[data-theme="light"] .glass-card .text-orange-200,
+    html[data-theme="light"] .glass-card .text-orange-300,
+    html[data-theme="light"] .glass-card .text-orange-400,
+    html[data-theme="light"] #phone-search-results .text-orange-300 {
+      color: #c2410c !important;
+    }
+    html[data-theme="light"] .glass-card .text-emerald-300,
+    html[data-theme="light"] .glass-card .text-emerald-400 {
+      color: #047857 !important;
+    }
+    html[data-theme="light"] .glass-card .border-slate-800,
+    html[data-theme="light"] .glass-card .border-slate-700,
+    html[data-theme="light"] .glass-card .border-slate-700\/80 {
+      border-color: #cbd5e1 !important;
+    }
+    html[data-theme="light"] .chip-active,
+    html[data-theme="light"] .chip-active * {
+      background: linear-gradient(135deg, #f97316, #ea580c) !important;
+      color: #ffffff !important;
+      border-color: #ea580c !important;
+    }
+    html[data-theme="light"] #phone-search-results {
+      background-color: #ffffff !important;
+      border-color: #f97316 !important;
+      box-shadow: 0 12px 28px rgba(15, 23, 42, 0.14) !important;
+    }
+    html[data-theme="light"] #phone-search-results > div:first-child {
+      background-color: #fff7ed !important;
+      border-color: #fed7aa !important;
+    }
+    html[data-theme="light"] #phone-search-results button:hover {
+      background-color: #ffedd5 !important;
+    }
+    html[data-theme="light"] input[type="range"].ff-slider {
+      background: #cbd5e1;
+    }
+    html[data-theme="light"] input[type="range"].ff-slider::-webkit-slider-thumb {
+      border-color: #ffffff;
+    }
+    html[data-theme="light"] input[type="range"].ff-slider::-moz-range-thumb {
+      border-color: #ffffff;
+    }
+    html[data-theme="light"] canvas.drag-canvas {
+      background: #0f172a;
+    }
+    html[data-theme="light"] #update-modal > div {
+      background-color: #ffffff !important;
+      border-color: #cbd5e1 !important;
+      color: #0f172a !important;
+    }
+    html[data-theme="light"] #update-modal .text-white {
+      color: #0f172a !important;
+    }
+    html[data-theme="light"] #update-modal .text-slate-300,
+    html[data-theme="light"] #update-modal .text-slate-400 {
+      color: #475569 !important;
+    }
+    html[data-theme="light"] #update-modal .bg-slate-900\/80,
+    html[data-theme="light"] #update-modal .bg-slate-950,
+    html[data-theme="light"] #update-modal .bg-slate-800 {
+      background-color: #f1f5f9 !important;
+      border-color: #cbd5e1 !important;
+      color: #0f172a !important;
+    }
   </style>
 </head>
 <body class="min-h-screen antialiased selection:bg-orange-500/30 selection:text-orange-200">
@@ -202,6 +388,11 @@
               Free Fire India &amp; MAX • 0–200 Scale
             </div>
             <div class="flex flex-wrap items-center gap-2">
+              <div id="theme-switcher" class="inline-flex items-center p-0.5 rounded-lg bg-slate-900/90 border border-slate-600/70 shadow-lg backdrop-blur-md" role="group" aria-label="Theme Switcher">
+                <button type="button" data-theme-btn="dark" class="theme-pill theme-pill-active px-2.5 py-1 rounded-md text-[11px] font-bold transition cursor-pointer">Dark</button>
+                <button type="button" data-theme-btn="glass" class="theme-pill px-2.5 py-1 rounded-md text-[11px] font-bold transition cursor-pointer">Glass</button>
+                <button type="button" data-theme-btn="light" class="theme-pill px-2.5 py-1 rounded-md text-[11px] font-bold transition cursor-pointer">Light</button>
+              </div>
               <button id="btn-copy-top" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-orange-500 hover:bg-orange-400 text-slate-950 font-bold text-xs sm:text-sm transition cursor-pointer shadow-lg shadow-orange-500/25">
                 <i data-lucide="copy" class="w-4 h-4"></i>
                 Copy Sensi
@@ -2230,6 +2421,39 @@
         renderAll();
         renderUpdateUI();
         resizeLabCanvas();
+
+        // Theme Switcher: Dark | Glass | Light (saved in localStorage)
+        const THEME_KEY = 'royal_sensi_theme_v1';
+        function applyTheme(themeName, notify) {
+          const valid = ['dark', 'glass', 'light'].includes(themeName) ? themeName : 'dark';
+          document.documentElement.setAttribute('data-theme', valid);
+          try { localStorage.setItem(THEME_KEY, valid); } catch (e) {}
+          document.querySelectorAll('[data-theme-btn]').forEach(btn => {
+            const active = btn.getAttribute('data-theme-btn') === valid;
+            btn.classList.toggle('theme-pill-active', active);
+          });
+          if (radarChart && radarChart.options && radarChart.options.scales && radarChart.options.scales.r) {
+            const isLight = valid === 'light';
+            const isGlass = valid === 'glass';
+            radarChart.options.scales.r.grid.color = isLight ? 'rgba(15, 23, 42, 0.12)' : (isGlass ? 'rgba(255, 255, 255, 0.2)' : 'rgba(148, 163, 184, 0.16)');
+            radarChart.options.scales.r.angleLines.color = isLight ? 'rgba(15, 23, 42, 0.12)' : (isGlass ? 'rgba(255, 255, 255, 0.2)' : 'rgba(148, 163, 184, 0.16)');
+            radarChart.options.scales.r.pointLabels.color = isLight ? '#0f172a' : '#e2e8f0';
+            radarChart.options.scales.r.ticks.color = isLight ? '#475569' : '#94a3b8';
+            radarChart.update();
+          }
+          if (notify) {
+            const labels = { dark: 'Dark Mode', glass: 'Glass Theme', light: 'Light Mode' };
+            showToast('Switched to ' + labels[valid]);
+          }
+        }
+        document.querySelectorAll('[data-theme-btn]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            applyTheme(btn.getAttribute('data-theme-btn'), true);
+          });
+        });
+        let savedTheme = 'dark';
+        try { savedTheme = localStorage.getItem(THEME_KEY) || 'dark'; } catch (e) {}
+        applyTheme(savedTheme, false);
 
         // Silently sync live JSON patch from GitHub Pages for all users
         const REMOTE_PATCH_URL = 'https://venugamer456-ops.github.io/royal-sensi/royal_sensi_patch.json';

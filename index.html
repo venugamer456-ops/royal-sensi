@@ -84,6 +84,40 @@
   </style>
 </head>
 <body class="min-h-screen antialiased selection:bg-orange-500/30 selection:text-orange-200">
+  <!-- Royal Sensi Intro Video Splash Screen -->
+  <div id="royal-intro-splash" style="position:fixed;inset:0;z-index:9999;background:#020617;display:flex;align-items:center;justify-content:center;transition:opacity 0.45s ease;">
+    <video id="royal-intro-video" src="./intro.mp4" autoplay muted playsinline preload="auto" style="width:100%;height:100%;object-fit:contain;max-width:100vw;max-height:100vh;background:#020617;"></video>
+    <button id="royal-intro-skip" type="button" style="position:absolute;top:16px;right:16px;padding:7px 14px;border-radius:9999px;background:rgba(15,23,42,0.8);color:#fb923c;border:1px solid rgba(251,146,60,0.45);font-size:12px;font-weight:700;cursor:pointer;backdrop-filter:blur(6px);">Skip &rarr;</button>
+  </div>
+  <script>
+    (function () {
+      var splash = document.getElementById('royal-intro-splash');
+      var vid = document.getElementById('royal-intro-video');
+      var skipBtn = document.getElementById('royal-intro-skip');
+      if (!splash || !vid) return;
+      var closed = false;
+      function closeSplash() {
+        if (closed) return;
+        closed = true;
+        try { vid.pause(); } catch (e) {}
+        splash.style.opacity = '0';
+        splash.style.pointerEvents = 'none';
+        setTimeout(function () {
+          if (splash && splash.parentNode) splash.parentNode.removeChild(splash);
+        }, 480);
+      }
+      if (skipBtn) skipBtn.addEventListener('click', closeSplash);
+      vid.addEventListener('ended', closeSplash);
+      vid.addEventListener('error', closeSplash);
+      // Fallback: if video cannot play within 2.5s (e.g. offline/not uploaded yet), close smoothly
+      var started = false;
+      vid.addEventListener('playing', function () { started = true; });
+      setTimeout(function () { if (!started) closeSplash(); }, 2500);
+      // Safety cap so splash never stays stuck
+      setTimeout(closeSplash, 11500);
+    })();
+  </script>
+
 
   <!-- Toast Container -->
   <div id="toast-container" class="fixed bottom-4 right-4 z-50 flex flex-col gap-2 pointer-events-none"></div>

@@ -213,6 +213,14 @@
     html[data-theme="light"] .glass-card .text-emerald-400 {
       color: #047857 !important;
     }
+    html[data-theme="light"] .glass-card .text-red-300,
+    html[data-theme="light"] .glass-card .text-red-400 {
+      color: #b91c1c !important;
+    }
+    html[data-theme="light"] .glass-card .text-sky-300,
+    html[data-theme="light"] .glass-card .text-sky-400 {
+      color: #0369a1 !important;
+    }
     html[data-theme="light"] .glass-card .border-slate-800,
     html[data-theme="light"] .glass-card .border-slate-700,
     html[data-theme="light"] .glass-card .border-slate-700\/80 {
@@ -620,6 +628,30 @@
             <!-- Rendered dynamically by JS -->
           </div>
 
+          <!-- Compact Fire Button Line & 1-Tap Aim Fine-Tuner -->
+          <div class="pt-1 space-y-2.5">
+            <div class="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-slate-900/80 border border-slate-800">
+              <div class="flex items-center gap-2 min-w-0">
+                <i data-lucide="crosshair" class="w-4 h-4 text-amber-400 shrink-0"></i>
+                <span class="text-xs font-bold text-white truncate">Recommended Fire Button</span>
+              </div>
+              <div class="flex items-center gap-1.5 shrink-0">
+                <button id="btn-fire-dec" type="button" class="w-6 h-6 rounded-md bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-xs border border-slate-700 cursor-pointer transition" aria-label="Decrease fire button size">−</button>
+                <span id="sensi-card-fire-size" class="w-11 text-center font-black text-sm text-amber-400 tabular-nums">47%</span>
+                <button id="btn-fire-inc" type="button" class="w-6 h-6 rounded-md bg-slate-800 hover:bg-slate-700 text-slate-200 font-bold text-xs border border-slate-700 cursor-pointer transition" aria-label="Increase fire button size">+</button>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-2">
+              <button id="btn-fix-body-stuck" type="button" class="flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-red-500/15 hover:bg-red-500/25 text-red-300 border border-red-500/35 text-xs font-bold transition cursor-pointer">
+                <span>Aim Stuck on Body (+)</span>
+              </button>
+              <button id="btn-fix-over-head" type="button" class="flex items-center justify-center gap-1.5 px-3 py-2.5 rounded-xl bg-sky-500/15 hover:bg-sky-500/25 text-sky-300 border border-sky-500/35 text-xs font-bold transition cursor-pointer">
+                <span>Aim Over Head (−)</span>
+              </button>
+            </div>
+          </div>
+
           <!-- Optional Gyroscope Readout -->
           <div id="gyro-panel" class="hidden mt-4 p-4 rounded-xl bg-slate-900/90 border border-orange-500/30 space-y-2.5">
             <div class="flex items-center justify-between">
@@ -811,10 +843,10 @@
           badge: 'CLASH SQUAD',
           title: 'CS Match HUD & Loadout',
           defaultRole: 'rusher',
-          fireSize: 50,
+          fireSize: 47,
           qws: 'ON (Shotgun / Deagle)',
           lfb: 'Always (Fast Gloo Wall)',
-          base: { general: 192, redDot: 184, scope2x: 166, scope4x: 152, sniper: 95, freeLook: 145 },
+          base: { general: 198, redDot: 194, scope2x: 176, scope4x: 164, sniper: 95, freeLook: 145 },
           weapons: ['MP40', 'M1887', 'Desert Eagle', 'UMP', 'M1014', 'Woodpecker'],
           tips: [
             'Place crosshair at upper-chest height before firing, then pull straight up in one smooth motion.',
@@ -828,10 +860,10 @@
           badge: 'BATTLE ROYALE',
           title: 'BR Match HUD & Loadout',
           defaultRole: 'balanced',
-          fireSize: 52,
+          fireSize: 48,
           qws: 'ON (AR + Sniper Swap)',
           lfb: 'Scope Only / Always',
-          base: { general: 180, redDot: 170, scope2x: 155, scope4x: 145, sniper: 95, freeLook: 130 },
+          base: { general: 194, redDot: 186, scope2x: 168, scope4x: 158, sniper: 95, freeLook: 140 },
           weapons: ['M4A1', 'AK47', 'SCAR', 'AWM', 'M82B', 'MP40'],
           tips: [
             'Keep 4x Scope lower than Red Dot so long-range AR bursts stay steady without recoil jump.',
@@ -1304,9 +1336,9 @@
         finger: '3f',
         dpi: 'default',
         gyro: false,
-        fireSize: 50,
+        fireSize: 47,
         isCustomEdited: false,
-        sensi: { general: 192, redDot: 184, scope2x: 166, scope4x: 152, sniper: 95, freeLook: 145 },
+        sensi: { general: 198, redDot: 194, scope2x: 176, scope4x: 164, sniper: 95, freeLook: 145 },
         savedProfiles: [],
         updatePrefs: {
           autoUpdate: true,
@@ -1594,6 +1626,8 @@
 
         // Fire Button preview
         document.getElementById('fire-size-label').textContent = state.fireSize + '%';
+        const cardFireEl = document.getElementById('sensi-card-fire-size');
+        if (cardFireEl) cardFireEl.textContent = state.fireSize + '%';
         document.getElementById('fire-size-slider').value = state.fireSize;
         const px = Math.round(22 + ((state.fireSize - 35) / 30) * 30);
         const preview = document.getElementById('fire-btn-preview');
@@ -2152,10 +2186,38 @@
           showToast('One-Tap Pro Boost applied (Gen 198 / RD 192)');
         });
 
-        // Fire Button Size Slider
+        // Fire Button Size Slider & Compact Card Controls
         document.getElementById('fire-size-slider').addEventListener('input', (e) => {
           state.fireSize = Number(e.target.value);
           renderModeDetails();
+        });
+        document.getElementById('btn-fire-dec').addEventListener('click', () => {
+          state.fireSize = clamp(state.fireSize - 1, 35, 65);
+          renderModeDetails();
+        });
+        document.getElementById('btn-fire-inc').addEventListener('click', () => {
+          state.fireSize = clamp(state.fireSize + 1, 35, 65);
+          renderModeDetails();
+        });
+
+        // 1-Tap Aim Fine-Tuner (Body Stuck + / Over Head -)
+        document.getElementById('btn-fix-body-stuck').addEventListener('click', () => {
+          state.sensi.general = clamp(state.sensi.general + 4, 20, 200);
+          state.sensi.redDot = clamp(state.sensi.redDot + 4, 20, 200);
+          state.sensi.scope2x = clamp(state.sensi.scope2x + 3, 20, 200);
+          state.sensi.scope4x = clamp(state.sensi.scope4x + 3, 20, 200);
+          state.isCustomEdited = true;
+          renderAll();
+          showToast('Boosted aim (+4 Gen/RD) to break body-lock!');
+        });
+        document.getElementById('btn-fix-over-head').addEventListener('click', () => {
+          state.sensi.general = clamp(state.sensi.general - 4, 20, 200);
+          state.sensi.redDot = clamp(state.sensi.redDot - 4, 20, 200);
+          state.sensi.scope2x = clamp(state.sensi.scope2x - 3, 20, 200);
+          state.sensi.scope4x = clamp(state.sensi.scope4x - 3, 20, 200);
+          state.isCustomEdited = true;
+          renderAll();
+          showToast('Lowered aim (−4 Gen/RD) to stop over-drag!');
         });
 
         // Copy & Reset Header Buttons

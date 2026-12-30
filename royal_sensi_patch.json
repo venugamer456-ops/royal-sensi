@@ -1,36 +1,36 @@
 {
   "app": "Royal Sensi",
-  "version": "v2.6",
+  "version": "v2.7",
   "obPatch": "OB52",
   "scale": "0-200",
-  "notes": "Expanded database with 377 mobile models across Redmi, Xiaomi, POCO, iQOO, Vivo, Realme, Samsung, OnePlus, Infinix, Tecno, OPPO, Motorola, Nothing, Pixel, iPhone, Lava, Itel, and ROG gaming phones.",
+  "notes": "BR & CS Body-Lock Fix: Boosted General, Red Dot, and 2x/4x Scope sensitivity with faster Fire Button sizing for cleaner red numbers while keeping 1v1 Room unchanged. Includes all 377 mobile models.",
   "modes": {
     "cs": {
       "name": "CS (Clash Squad)",
-      "fireButtonSize": 50,
+      "fireButtonSize": 47,
       "aimPrecision": "Default",
       "quickWeaponSwitch": true,
       "sensitivity": {
-        "general": 192,
-        "redDot": 184,
-        "scope2x": 166,
-        "scope4x": 152,
+        "general": 198,
+        "redDot": 194,
+        "scope2x": 176,
+        "scope4x": 164,
         "sniper": 95,
         "freeLook": 145
       }
     },
     "br": {
       "name": "BR (Battle Royale)",
-      "fireButtonSize": 52,
+      "fireButtonSize": 48,
       "aimPrecision": "Default",
       "quickWeaponSwitch": true,
       "sensitivity": {
-        "general": 180,
-        "redDot": 170,
-        "scope2x": 155,
-        "scope4x": 145,
+        "general": 194,
+        "redDot": 186,
+        "scope2x": 168,
+        "scope4x": 158,
         "sniper": 95,
-        "freeLook": 130
+        "freeLook": 140
       }
     },
     "room1v1": {

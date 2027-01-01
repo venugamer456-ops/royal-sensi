@@ -2564,6 +2564,31 @@
       });
     })();
   </script>
+  <!-- Safe DPI Suggestion Box -->
+<div style="max-width: 440px; margin: 24px auto 16px auto; padding: 18px; background: rgba(15, 23, 42, 0.85); border: 1px solid rgba(245, 158, 11, 0.35); border-radius: 16px; text-align: center; font-family: 'Inter', sans-serif;">
+  <h3 style="margin: 0 0 6px 0; color: #fbbf24; font-size: 16px; font-weight: 700;">⚡ Safe DPI Suggestion</h3>
+  <p style="margin: 0 0 14px 0; color: #94a3b8; font-size: 12px;">Select your phone RAM for safe Free Fire DPI</p>
+  <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-bottom: 14px;">
+    <button type="button" onclick="rsShowDpi('2-3GB','390 - 411','450')" style="background: #1e293b; color: #f8fafc; border: 1px solid #334155; padding: 8px 12px; border-radius: 10px; font-size: 13px; font-weight: 600; cursor: pointer;">2–3 GB</button>
+    <button type="button" onclick="rsShowDpi('4GB','411 - 460','500')" style="background: #1e293b; color: #f8fafc; border: 1px solid #334155; padding: 8px 12px; border-radius: 10px; font-size: 13px; font-weight: 600; cursor: pointer;">4 GB</button>
+    <button type="button" onclick="rsShowDpi('6GB','460 - 520','550')" style="background: #1e293b; color: #f8fafc; border: 1px solid #334155; padding: 8px 12px; border-radius: 10px; font-size: 13px; font-weight: 600; cursor: pointer;">6 GB</button>
+    <button type="button" onclick="rsShowDpi('8GB','500 - 550','600')" style="background: #1e293b; color: #f8fafc; border: 1px solid #334155; padding: 8px 12px; border-radius: 10px; font-size: 13px; font-weight: 600; cursor: pointer;">8 GB</button>
+    <button type="button" onclick="rsShowDpi('12GB+','540 - 600','600')" style="background: #1e293b; color: #f8fafc; border: 1px solid #334155; padding: 8px 12px; border-radius: 10px; font-size: 13px; font-weight: 600; cursor: pointer;">12 GB+</button>
+  </div>
+  <div id="rsDpiResult" style="background: rgba(245, 158, 11, 0.1); border: 1px solid rgba(245, 158, 11, 0.25); border-radius: 12px; padding: 12px;">
+    <div style="color: #94a3b8; font-size: 12px;">Recommended Safe DPI (<span id="rsDpiRam">4GB</span>)</div>
+    <div id="rsDpiVal" style="color: #fbbf24; font-size: 24px; font-weight: 800; margin: 4px 0;">411 - 460</div>
+    <div style="color: #cbd5e1; font-size: 11px;">⚠️ Max Safe Limit: <strong id="rsDpiMax">500</strong> (Never exceed 600 DPI)</div>
+  </div>
+</div>
+<script>
+function rsShowDpi(ram, dpi, maxDpi) {
+  document.getElementById('rsDpiRam').textContent = ram;
+  document.getElementById('rsDpiVal').textContent = dpi;
+  document.getElementById('rsDpiMax').textContent = maxDpi;
+}
+</script>
+
 <div style="text-align: center; margin: 24px auto 32px auto; padding: 0 16px;">
   <a href="https://docs.google.com/forms/d/e/1FAIpQLSdBjnNAmNmHG3lFVJs-FptH-TmgAH7JYuDT-Sx1X6J_81wruA/viewform?usp=header"
      target="_blank"
